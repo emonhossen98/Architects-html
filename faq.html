@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — FAQ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {  --page-hero-h: 46vh; --primary-color:#ff7f7e; --primary-hover-color:#ff6564; --secondary-color:#3498db; --dark-bg:#1a1a1a; --light-gray:#f8f9fa; }
+      body { font-family:"Nunito Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:#2b2b2b; background:#fff; }
+      /* Header */
+      #header .navbar { background:rgba(255,255,255,.95); backdrop-filter: blur(10px); box-shadow:0 2px 10px rgba(0,0,0,.08); }
+      #header .navbar-brand { font-weight:800; color:var(--primary-color)!important; letter-spacing:.3px; }
+      .nav-link.active, .nav-link:hover { color:var(--secondary-color)!important; }
+      /* Hero */
+    .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+      /* Search/filters */
+      .toolbar { background:var(--light-gray); border-top:1px solid #eee; border-bottom:1px solid #eee; }
+      .btn-ghost { border:1px solid #ddd; background:#fff; border-radius:6px; }
+      .chip { display:inline-flex; align-items:center; gap:6px; padding:8px 12px; border:1px solid #ddd; border-radius:999px; background:#fff; font-size:.9rem; cursor:pointer; transition: all .2s ease; }
+      .chip.active { border-color:var(--secondary-color); color:var(--secondary-color); background:rgba(52,152,219,.08); }
+      /* Cards */
+      .faq-card { border:none; border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+      .contact-card { border:none; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+      /* CTA */
+      .cta-band { background: linear-gradient( to right, var(--secondary-color), var(--primary-color) ); color:#fff; border-radius: 12px; }
+      /* Footer */
+      #footer { background:var(--dark-bg); color:#fff; padding:60px 0 30px; }
+      #footer .footer-section h5{ color:#fff; margin-bottom:20px; font-weight:700; }
+      #footer .footer-section ul{ list-style:none; padding:0; }
+      #footer .footer-section ul li{ margin-bottom:8px; }
+      #footer .footer-section ul li a{ color:#bbb; text-decoration:none; }
+      #footer .footer-section ul li a:hover{ color:var(--secondary-color); }
+      #footer .footer-bottom{ border-top:1px solid #333; margin-top:40px; padding-top:20px; text-align:center; color:#bbb; }
+    </style>
+    <link rel="stylesheet" href="./asset/css/style.css" />
+        <link rel="stylesheet" href="./asset/css/responsive.css" />
+  </head>
+  <body>
+ <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To Call</a></li>
+                <li><a class="dropdown-item" href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item" href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2" href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+     <!-- Hero -->
+        <section class="page-hero">
+            <div class="container position-relative">
+                <h1 class="display-5 fw-bold">Frequently Asked Questions</h1>
+                <p class="lead mb-2">Everything about working with Beryl — process, pricing, timelines, and more.</p>
+                <div class="breadcrumbs small opacity-75">
+                    <a href="./index.html">Home</a> · <span>FAQ</span>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- Toolbar / Search -->
+    <section class="toolbar py-3">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-6">
+            <div class="input-group">
+              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
+              <input id="searchInput" type="text" class="form-control" placeholder="Search questions (e.g., fee, timeline, interior)…" />
+            </div>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="d-inline-flex gap-2 flex-wrap">
+              <button class="chip" data-tag="process"><i class="fa-regular fa-compass"></i> Process</button>
+              <button class="chip" data-tag="pricing"><i class="fa-solid fa-coins"></i> Pricing</button>
+              <button class="chip" data-tag="timeline"><i class="fa-regular fa-calendar"></i> Timeline</button>
+              <button class="chip" data-tag="interior"><i class="fa-solid fa-couch"></i> Interior</button>
+              <button class="chip" data-tag="sustainability"><i class="fa-solid fa-leaf"></i> Sustainability</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card faq-card p-3 p-md-4">
+              <div class="accordion" id="faqAccordion"></div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card contact-card p-3 p-md-4">
+              <h5 class="fw-bold" style="color:var(--primary-color)">Still have questions?</h5>
+              <p class="small text-muted">Our team is happy to help you with budgets, feasibility and next steps for your project.</p>
+              <a href="./index.html#contact" class="btn btn-dark w-100 mb-2"><i class="fa-solid fa-envelope me-1"></i> Contact Us</a>
+              <a href="mailto:info@beryl-architects.com" class="btn btn-ghost w-100"><i class="fa-regular fa-paper-plane me-1"></i> info@beryl-architects.com</a>
+              <hr/>
+              <p class="small text-muted mb-1"><i class="fa-solid fa-clock me-1"></i> Office hours</p>
+              <p class="small">Sun–Thu, 10:00–18:00 (BST)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="mt-5 p-4 p-md-5 cta-band d-flex flex-column flex-md-row align-items-center justify-content-between">
+          <div class="mb-3 mb-md-0">
+            <h3 class="fw-bold m-0">Ready to start your project?</h3>
+            <p class="m-0">Book a free 20‑minute consultation with our architects.</p>
+          </div>
+          <a href="./booktocall.html" class="btn btn-light btn-lg">Book To Call</a>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // FAQ dataset
+      const faqs = [
+        { id:1, q:'আপনারা কোন কোন সার্ভিস দেন?', tag:['process'], a:'আমরা Architecture, Interior Design, Urban Planning, Project Management এবং Sustainability Consulting প্রদান করি।'},
+        { id:2, q:'প্রজেক্ট শুরু করতে কী কী তথ্য দরকার?', tag:['process'], a:'সাইট লোকেশন, প্লট ডকুমেন্ট, বাজেট রেঞ্জ, টাইমলাইন, এবং ফাংশনাল রিকোয়ারমেন্ট (বেডরুম/ফ্লোর কাউন্ট ইত্যাদি) দরকার হয়।'},
+        { id:3, q:'ফি/প্রাইসিং কীভাবে কাজ করে?', tag:['pricing'], a:'স্কোপ, সাইজ এবং জটিলতার উপর নির্ভর করে আমরা লাম্পসাম বা পারসেন্টেজ-বেজড ফি অফার করি। প্রাথমিক কনসাল্টেশন ফ্রি।'},
+        { id:4, q:'টাইমলাইন কতদিন?', tag:['timeline'], a:'কনসেপ্ট 2–4 সপ্তাহ, ডিটেইলড ড্রয়িং 6–10 সপ্তাহ, অথরিটি অ্যাপ্রুভাল নির্ভর করে লোকাল রেগুলেশন-এর উপর।'},
+        { id:5, q:'ইন্টেরিয়র ডিজাইন সাপোর্ট পান?', tag:['interior'], a:'হ্যাঁ, FF&E সিলেকশন, 3D ভিউ, সাইট সুপারভিশন সহ সম্পূর্ণ ইন্টেরিয়র সাপোর্ট দেই।'},
+        { id:6, q:'সাসটেইনেবল ডিজাইনে কী কী করেন?', tag:['sustainability'], a:'প্যাসিভ কুলিং, ডেলাইট অপটিমাইজেশন, গ্রিন রুফ/ওয়াল, রেইনওয়াটার হারভেস্টিং, সোলার রেডিনেস ইত্যাদি ইন্টিগ্রেট করি।'},
+        { id:7, q:'আপনারা কি সাইট সুপারভিশন করেন?', tag:['process'], a:'হ্যাঁ, প্রজেক্ট এগ্রিমেন্ট মোতাবেক সাইট ভিজিট/সুপারভিশন অফার করি।'},
+        { id:8, q:'ড্রয়িং/বিড ডকুমেন্টেশন দেন?', tag:['process'], a:'হ্যাঁ, টেন্ডার প্যাকেজ, BOQ, স্পেসিফিকেশন এবং কনস্ট্রাকশন ডকস প্রস্তুত করি।'},
+        { id:9, q:'পেমেন্ট শিডিউল কেমন?', tag:['pricing'], a:'মাইলস্টোন-ভিত্তিক: অ্যাডভান্স, কনসেপ্ট অ্যাপ্রুভাল, ডিডি, কনস্ট্রাকশন ডকস, এবং হ্যান্ডওভার।'},
+        { id:10, q:'আন্তর্জাতিক প্রজেক্ট নেন?', tag:['process'], a:'হ্যাঁ, রিমোট কো-অর্ডিনেশন এবং লোকাল পার্টনার-এর সঙ্গে কাজ করি।'}
+      ];
+
+      const accord = document.getElementById('faqAccordion');
+      const searchInput = document.getElementById('searchInput');
+      const chips = document.querySelectorAll('.chip');
+      let activeTag = '';
+
+      function matchFilters(item){
+        const q = (searchInput.value||'').toLowerCase().trim();
+        const bySearch = !q || item.q.toLowerCase().includes(q) || item.a.toLowerCase().includes(q);
+        const byTag = !activeTag || item.tag.includes(activeTag);
+        return bySearch && byTag;
+      }
+
+      function render(){
+        const filtered = faqs.filter(matchFilters);
+        if(!filtered.length){ accord.innerHTML = `<div class='p-3 text-center text-muted'>No results. Try a different keyword or clear filters.</div>`; return; }
+        accord.innerHTML = filtered.map((f,i)=>`
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="h${f.id}">
+              <button class="accordion-button ${i? 'collapsed':''}" type="button" data-bs-toggle="collapse" data-bs-target="#c${f.id}">
+                ${f.q}
+              </button>
+            </h2>
+            <div id="c${f.id}" class="accordion-collapse collapse ${i? '':'show'}" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">${f.a}</div>
+            </div>
+          </div>`).join('');
+      }
+
+      searchInput.addEventListener('input', render);
+      chips.forEach(ch=>{
+        ch.addEventListener('click', ()=>{
+          if(activeTag===ch.dataset.tag){ activeTag=''; ch.classList.remove('active'); }
+          else { activeTag = ch.dataset.tag; chips.forEach(c=>c.classList.remove('active')); ch.classList.add('active'); }
+          render();
+        });
+      });
+
+      render();
+    </script>
+  </body>
+</html>

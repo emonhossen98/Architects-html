@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — Publications</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+      <link rel="stylesheet" href="./asset/css/style.css" />
+      <link rel="stylesheet" href="./asset/css/responsive.css" />
+    <style>
+      :root {
+        --primary-color: #ff7f7e;
+        --primary-hover-color: #ff6564;
+        --secondary-color: #3498db;
+        --dark-bg: #1a1a1a;
+        --light-gray: #f8f9fa;
+        --page-hero-h: 46vh;
+      }
+      body {
+        font-family: "Roboto", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #fff;
+      }
+
+      /* Header — kept same design */
+      #header .navbar {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      #header .navbar-brand {
+        font-weight: bold;
+        color: var(--primary-color) !important;
+      }
+      .nav-link.active,
+      .nav-link:hover {
+        color: var(--secondary-color) !important;
+      }
+
+       .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+      /* Toolbar */
+      .toolbar {
+        background: var(--light-gray);
+        padding: 18px 0;
+        border-bottom: 1px solid #eee;
+      }
+      .form-select, .form-control {
+        border-radius: 6px;
+      }
+      .filter-badge {
+        border: 1px dashed #ddd;
+        border-radius: 20px;
+        padding: 6px 12px;
+        font-size: 0.85rem;
+        margin: 4px;
+        background: #fff;
+      }
+
+      /* Publication cards */
+      .pub-card {
+        border: none;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        height: 100%;
+        background: #fff;
+      }
+      .pub-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.12);
+      }
+      .pub-thumb {
+        height: 180px;
+        background: #eaeaea;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .pub-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .pub-meta {
+        font-size: 0.9rem;
+        color: #666;
+      }
+      .tag {
+        display: inline-block;
+        padding: 4px 10px;
+        font-size: 0.75rem;
+        background: rgba(52, 152, 219, 0.1);
+        color: var(--secondary-color);
+        border-radius: 999px;
+        margin-right: 6px;
+      }
+      .btn-ghost {
+        border: 1px solid #ddd;
+        background: #fff;
+        border-radius: 6px;
+      }
+
+      /* CTA band */
+      .cta-band {
+        background: linear-gradient( to right, var(--secondary-color), var(--primary-color));
+        color: #fff;
+        border-radius: 10px;
+      }
+
+      /* Footer — kept same design */
+      #footer {
+        background: var(--dark-bg);
+        color: white;
+        padding: 60px 0 30px;
+      }
+      #footer .footer-section h5 {
+        color: white;
+        margin-bottom: 20px;
+        font-weight: 600;
+      }
+      #footer .footer-section ul {
+        list-style: none;
+        padding: 0;
+      }
+      #footer .footer-section ul li { margin-bottom: 8px; }
+      #footer .footer-section ul li a {
+        color: #bbb;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+      #footer .footer-section ul li a:hover { color: var(--secondary-color); }
+      #footer .footer-bottom {
+        border-top: 1px solid #444;
+        margin-top: 40px;
+        padding-top: 20px;
+        text-align: center;
+        color: #bbb;
+      }
+    </style>
+  </head>
+  <body>
+     <!-- Navigation -->
+    <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To Call</a></li>
+                <li><a class="dropdown-item" href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item" href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2" href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+
+    <!-- Hero -->
+        <section class="page-hero">
+            <div class="container position-relative">
+                <h1 class="display-5 fw-bold">Publications</h1>
+                <p class="lead mb-2">Research, press features, and thought leadership by
+          Beryl Architects</p>
+                <div class="breadcrumbs small opacity-75">
+                    <a href="./index.html">Home</a> · <span>Publications</span>
+                </div>
+            </div>
+        </section>
+
+    <!-- Toolbar / Filters -->
+    <section class="toolbar">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-4">
+            <div class="input-group">
+              <span class="input-group-text bg-white"><i
+                  class="fa-solid fa-magnifying-glass"></i></span>
+              <input id="searchInput" type="text" class="form-control"
+                placeholder="Search by title, author or journal…" />
+            </div>
+          </div>
+          <div class="col-md-3">
+            <select id="yearFilter" class="form-select">
+              <option value>All Years</option>
+              <option>2025</option>
+              <option>2024</option>
+              <option>2023</option>
+              <option>2022</option>
+              <option>2021</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <select id="typeFilter" class="form-select">
+              <option value>All Types</option>
+              <option value="journal">Journal</option>
+              <option value="conference">Conference</option>
+              <option value="press">Press</option>
+              <option value="case">Case Study</option>
+              <option value="whitepaper">Whitepaper</option>
+            </select>
+          </div>
+          <div class="col-md-2 text-md-end">
+            <button id="clearFilters" class="btn btn-ghost w-100"><i
+                class="fa-solid fa-rotate"></i> Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Grid -->
+    <main class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="m-0"
+            style="color: var(--primary-color); font-weight:700">Featured &
+            Recent</h2>
+          <div id="activeFilters" class="d-flex flex-wrap"></div>
+        </div>
+
+        <div id="pubGrid" class="row g-4">
+          <!-- Cards populated from the inline dataset below -->
+        </div>
+
+        <!-- Pagination (simple) -->
+        <nav class="mt-4 d-flex justify-content-center"
+          aria-label="Publications pagination">
+          <ul class="pagination" id="pager"></ul>
+        </nav>
+      </div>
+    </main>
+
+    <!-- CTA Band -->
+    <section class="py-5">
+      <div class="container">
+        <div
+          class="p-4 p-md-5 cta-band d-flex flex-column flex-md-row align-items-center justify-content-between">
+          <div class="mb-3 mb-md-0">
+            <h3 class="fw-bold m-0">Want full texts or media kits?</h3>
+            <p class="m-0">Email <strong>info@beryl-architects.com</strong> or
+              use our contact form for access permissions.</p>
+          </div>
+          <a href="./contact.html" class="btn btn-light btn-lg">Contact
+            Us</a>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Navbar background tweak on scroll (same feel)
+      window.addEventListener('scroll', function () {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+        } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+        }
+      });
+
+      // ---- Publications dataset (replace with CMS/API as needed) ----
+      const publications = [
+        {
+          id: 1,
+          title: 'Passive Cooling Strategies for Tropical High-Rises',
+          authors: 'F. Sultana, A. Hassan',
+          journal: 'Journal of Sustainable Architecture',
+          year: 2025,
+          type: 'journal',
+          cover: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Sustainability', 'High-Rise'],
+          link: './singlepublications.html',
+        },
+        {
+          id: 2,
+          title: 'Urban Infill & Community Cohesion: A Dhaka Case Study',
+          authors: 'K. Ahmed, N. Jahan',
+          journal: 'South Asian Urbanism Conf. (SAUC)',
+          year: 2024,
+          type: 'conference',
+          cover: 'https://images.unsplash.com/photo-1496302662116-35cc4f36df92?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Urban Planning', 'Community'],
+          link: './singlepublications.html',
+        },
+        {
+          id: 3,
+          title: 'Adaptive Reuse of Industrial Sheds for Cultural Hubs',
+          authors: 'R. Hasan, N. Begum',
+          journal: 'Design Bangladesh Magazine',
+          year: 2024,
+          type: 'press',
+          cover: 'https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Adaptive Reuse', 'Culture'],
+          link: './singlepublications.html',
+        },
+        {
+          id: 4,
+          title: 'Daylight Optimization in Dense Urban Contexts',
+          authors: 'M. R. Khan',
+          journal: 'Whitepaper — Beryl Research Lab',
+          year: 2023,
+          type: 'whitepaper',
+          cover: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Daylight', 'Simulation'],
+          link: './singlepublications.html',
+        },
+        {
+          id: 5,
+          title: 'Biophilic Interiors for Workplace Wellbeing',
+          authors: 'N. Begum',
+          journal: 'Interior Asia (Press Feature)',
+          year: 2023,
+          type: 'press',
+          cover: 'https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Interior', 'Biophilic'],
+          link: './singlepublications.html',
+        },
+        {
+          id: 6,
+          title: 'Affordable Housing: Modular Typologies',
+          authors: 'A. Hassan, S. Khatun',
+          journal: 'Dhaka Architecture Review',
+          year: 2022,
+          type: 'journal',
+          cover: 'https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1200&q=60',
+          tags: ['Housing', 'Modular'],
+          link: './singlepublications.html',
+        },
+      ];
+
+      // ---- Rendering with filters & pager ----
+      const pageSize = 6; // tweak if needed
+      let currentPage = 1;
+
+      const grid = document.getElementById('pubGrid');
+      const pager = document.getElementById('pager');
+      const searchInput = document.getElementById('searchInput');
+      const yearFilter = document.getElementById('yearFilter');
+      const typeFilter = document.getElementById('typeFilter');
+      const clearBtn = document.getElementById('clearFilters');
+      const activeFilters = document.getElementById('activeFilters');
+
+      function matchFilters(pub) {
+        const q = (searchInput.value || '').toLowerCase().trim();
+        const bySearch = !q ||
+          pub.title.toLowerCase().includes(q) ||
+          pub.authors.toLowerCase().includes(q) ||
+          pub.journal.toLowerCase().includes(q);
+        const byYear = !yearFilter.value || String(pub.year) === yearFilter.value;
+        const byType = !typeFilter.value || pub.type === typeFilter.value;
+        return bySearch && byYear && byType;
+      }
+
+      function renderActiveFilters() {
+        activeFilters.innerHTML = '';
+        if (searchInput.value) {
+          activeFilters.insertAdjacentHTML('beforeend', `<span class="filter-badge"><i class="fa-solid fa-magnifying-glass me-1"></i> ${searchInput.value}</span>`);
+        }
+        if (yearFilter.value) {
+          activeFilters.insertAdjacentHTML('beforeend', `<span class="filter-badge"><i class="fa-regular fa-calendar me-1"></i> ${yearFilter.value}</span>`);
+        }
+        if (typeFilter.value) {
+          const vMap = {journal:'Journal', conference:'Conference', press:'Press', case:'Case Study', whitepaper:'Whitepaper'};
+          activeFilters.insertAdjacentHTML('beforeend', `<span class="filter-badge"><i class="fa-regular fa-file-lines me-1"></i> ${vMap[typeFilter.value] || typeFilter.value}</span>`);
+        }
+      }
+
+      function renderGrid() {
+        const filtered = publications.filter(matchFilters);
+        const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+        currentPage = Math.min(currentPage, totalPages);
+        const start = (currentPage - 1) * pageSize;
+        const pageItems = filtered.slice(start, start + pageSize);
+
+        grid.innerHTML = pageItems
+          .map((p) => {
+            const icon = p.type === 'journal' ? 'fa-book-open' : p.type === 'conference' ? 'fa-users-rectangle' : p.type === 'whitepaper' ? 'fa-file-pdf' : 'fa-newspaper';
+            return `
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="card pub-card h-100">
+                  <div class="pub-thumb">${p.cover ? `<img src="${p.cover}" alt="${p.title}">` : `<i class="fa-solid ${icon} fa-3x text-muted"></i>`}</div>
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center pub-meta mb-2">
+                      <span><i class="fa-regular fa-calendar me-1"></i>${p.year}</span>
+                      <span class="text-uppercase" style="letter-spacing:.5px;color:var(--secondary-color);font-weight:600">${p.type}</span>
+                    </div>
+                    <h5 class="card-title" style="color:var(--primary-color);font-weight:700">${p.title}</h5>
+                    <p class="pub-meta mb-2"><i class="fa-regular fa-user me-1"></i>${p.authors}</p>
+                    <p class="pub-meta"><i class="fa-regular fa-building me-1"></i>${p.journal}</p>
+                    <div class="mt-2">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+                  </div>
+                  <div class="card-footer bg-white d-flex gap-2">
+                    <a href="${p.link}" class="btn btn-sm btn-dark"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i>View</a>
+                    <button class="btn btn-sm btn-ghost" onclick="copyCitation(${p.id})"><i class="fa-solid fa-quote-left me-1"></i>Cite</button>
+                  </div>
+                </article>
+              </div>`;
+          })
+          .join('');
+
+        // pager
+        pager.innerHTML = '';
+        const makeItem = (label, page, disabled = false, active = false) => `
+          <li class="page-item ${disabled ? 'disabled' : ''} ${active ? 'active' : ''}">
+            <a class="page-link" href="#" onclick="goPage(${page});return false;">${label}</a>
+          </li>`;
+        pager.insertAdjacentHTML('beforeend', makeItem('&laquo;', Math.max(1, currentPage - 1), currentPage === 1));
+        for (let i = 1; i <= totalPages; i++) {
+          pager.insertAdjacentHTML('beforeend', makeItem(i, i, false, i === currentPage));
+        }
+        pager.insertAdjacentHTML('beforeend', makeItem('&raquo;', Math.min(totalPages, currentPage + 1), currentPage === totalPages));
+
+        renderActiveFilters();
+      }
+
+      function goPage(n) {
+        currentPage = n;
+        renderGrid();
+      }
+
+      function copyCitation(id) {
+        const p = publications.find((x) => x.id === id);
+        if (!p) return;
+        const citation = `${p.authors} (${p.year}). ${p.title}. ${p.journal}.`;
+        navigator.clipboard.writeText(citation).then(() => {
+          const btns = document.querySelectorAll('.btn');
+          // tiny toast using aria-live region
+          const toast = document.createElement('div');
+          toast.className = 'position-fixed bottom-0 end-0 p-3';
+          toast.innerHTML = `<div class="alert alert-success shadow" role="alert"><i class='fa-solid fa-clipboard-check me-1'></i> Citation copied!</div>`;
+          document.body.appendChild(toast);
+          setTimeout(() => toast.remove(), 1400);
+        });
+      }
+
+      // events
+      [searchInput, yearFilter, typeFilter].forEach((el) =>
+        el.addEventListener('input', () => {
+          currentPage = 1;
+          renderGrid();
+        })
+      );
+      document.getElementById('clearFilters').addEventListener('click', () => {
+        searchInput.value = '';
+        yearFilter.value = '';
+        typeFilter.value = '';
+        currentPage = 1;
+        renderGrid();
+      });
+
+      // init
+      renderGrid();
+    </script>
+  </body>
+</html>

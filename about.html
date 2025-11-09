@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>About Us — Beryl Architects</title>
+
+        <!-- Bootstrap -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+            rel="stylesheet" />
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet" />
+
+        <!-- Your site CSS -->
+        <link rel="stylesheet" href="./asset/css/style.css" />
+        <link rel="stylesheet" href="./asset/css/responsive.css" />
+        <style>
+    :root { --page-hero-h: 46vh; }
+    .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+    .value-card { border:none; border-radius:6px; background:#fff; box-shadow:0 10px 24px rgba(0,0,0,.08); height:100%; }
+    .stat-pill { background:#fff; border-radius:999px; padding:.9rem 1.3rem; display:inline-flex; align-items:center; gap:.6rem; box-shadow:0 8px 20px rgba(0,0,0,.08); }
+    .timeline { position:relative; }
+    .timeline::before{ content:""; position:absolute; left:calc(50% - 2px); top:0; bottom:0; width:4px; background:var(--light-gray); }
+    .tl-item{ position:relative; }
+    .tl-item .dot{ position:absolute; left:50%; transform:translate(-50%, 0); width:14px; height:14px; border-radius:50%; background:var(--primary-color); box-shadow:0 0 0 6px rgba(255,127,126,.25); }
+    .award-card{ border:none; border-radius:6px; box-shadow:0 10px 24px rgba(0,0,0,.08); }
+    .client-logo{ filter:grayscale(100%); opacity:.8; transition:.2s; max-height:54px; object-fit:contain; }
+    .client-logo:hover{ filter:none; opacity:1; }
+  </style>
+    </head>
+    <body>
+        <!-- Navigation -->
+        <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+            style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link"
+                                href="./index.html">Home</a></li>
+
+                        <li class="nav-item"><a class="nav-link"
+                                href="./services.html">Services</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle"
+                                href="#"
+                                id="navServices"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                data-bs-display="static"
+                                aria-expanded="false">
+                                Explore
+                            </a>
+                            <ul class="dropdown-menu shadow"
+                                aria-labelledby="navServices">
+                                <li><a class="dropdown-item"
+                                        href="./awards.html">Awards</a></li>
+                                <li><a class="dropdown-item"
+                                        href="./booktocall.html">Book To
+                                        Call</a></li>
+                                <li><a class="dropdown-item"
+                                        href="./careers.html">Careers</a></li>
+                                <li><a class="dropdown-item"
+                                        href="./faq.html">Faq</a></li>
+                                <li><a class="dropdown-item"
+                                        href="./publications.html">Publications</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link"
+                                href="./about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="./team.html">Team</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="./blog-list.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="./contact.html">Contact</a></li>
+
+                        <!-- Button-like menu link -->
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn btn-primary px-4 py-2"
+                                href="./booktocall.html">Books to
+                                Call</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="container position-relative">
+                <h1 class="display-5 fw-bold">About Beryl Architects</h1>
+                <p class="lead mb-2">Shaping spaces. Enriching lives.</p>
+                <div class="breadcrumbs small opacity-75">
+                    <a href="./index.html">Home</a> · <span>About</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story -->
+        <section class="py-5" id="story">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <img src="./asset/images/about/about.jpg" alt="Studio"
+                            class="img-fluid rounded-3 shadow-sm" />
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="section-title mb-3">Our Story</h2>
+                        <p class="mb-3">For over two decades, Beryl Architects
+                            has partnered with civic bodies, developers, and
+                            communities to deliver responsible, future-ready
+                            places—from cultural centers to high-performance
+                            offices and resilient waterfronts.</p>
+                        <p class="mb-4">We blend computational design, passive
+                            strategies, and timeless craft to create
+                            environments that are delightful to inhabit and
+                            efficient to run.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <span class="stat-pill"><i
+                                    class="fa-solid fa-building text-primary"></i>
+                                150+ Projects</span>
+                            <span class="stat-pill"><i
+                                    class="fa-solid fa-award text-primary"></i>
+                                25 Awards</span>
+                            <span class="stat-pill"><i
+                                    class="fa-solid fa-users text-primary"></i>
+                                50 Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values -->
+        <section class="py-5 bg-light" id="values">
+            <div class="container">
+                <h2 class="section-title">Values & Approach</h2>
+                <p class="section-subtitle">Human-centered design, measurable
+                    performance, and a culture of collaboration.</p>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="value-card p-4 h-100">
+                            <i
+                                class="fa-solid fa-seedling fa-2x text-primary mb-3"></i>
+                            <h5>Sustainability First</h5>
+                            <p class="mb-0">Net‑zero strategies, daylight
+                                optimization, and low‑embodied carbon
+                                materials.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="value-card p-4 h-100">
+                            <i
+                                class="fa-solid fa-diagram-project fa-2x text-primary mb-3"></i>
+                            <h5>Integrated Delivery</h5>
+                            <p class="mb-0">Architecture, interiors, and
+                                planning under one roof for seamless
+                                outcomes.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="value-card p-4 h-100">
+                            <i
+                                class="fa-solid fa-microchip fa-2x text-primary mb-3"></i>
+                            <h5>Parametric Tools</h5>
+                            <p class="mb-0">Performance-driven design using
+                                data, simulation, and generative workflows.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="value-card p-4 h-100">
+                            <i
+                                class="fa-solid fa-handshake fa-2x text-primary mb-3"></i>
+                            <h5>Client Partnership</h5>
+                            <p class="mb-0">Transparent processes, clear
+                                milestones, and long-term support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="py-5" id="timeline">
+            <div class="container">
+                <h2 class="section-title">Milestones</h2>
+                <div class="timeline mt-4">
+                    <div class="row g-5">
+                        <div class="col-md-6 tl-item">
+                            <div class="dot"></div>
+                            <h5>2003 — Studio Founded</h5>
+                            <p class="text-muted">Began as a small practice
+                                focused on residential and community projects in
+                                Dhaka.</p>
+                        </div>
+                        <div class="col-md-6 tl-item">
+                            <div class="dot"></div>
+                            <h5>2012 — Public Realm Work</h5>
+                            <p class="text-muted">Expanded into urban design and
+                                transit‑adjacent development.</p>
+                        </div>
+                        <div class="col-md-6 tl-item">
+                            <div class="dot"></div>
+                            <h5>2018 — Net‑Zero Commitment</h5>
+                            <p class="text-muted">Adopted studio‑wide
+                                sustainability targets and internal
+                                tracking.</p>
+                        </div>
+                        <div class="col-md-6 tl-item">
+                            <div class="dot"></div>
+                            <h5>2025 — Dhaka Studio Expansion</h5>
+                            <p class="text-muted">Doubling capacity to support
+                                civic and cultural projects across South
+                                Asia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards & Press -->
+        <section class="py-5 bg-light" id="awards">
+            <div class="container">
+                <h2 class="section-title">Awards & Press</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card award-card h-100 p-3">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <i
+                                    class="fa-solid fa-trophy fa-2x text-primary"></i>
+                                <h5 class="mb-0">Sustainability Prize
+                                    (2025)</h5>
+                            </div>
+                            <p class="mb-2 text-muted">Green Office Complex
+                                recognized for net‑zero strategy and adaptive
+                                façades.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card award-card h-100 p-3">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <i
+                                    class="fa-solid fa-newspaper fa-2x text-primary"></i>
+                                <h5 class="mb-0">ArchDaily Feature</h5>
+                            </div>
+                            <p class="mb-2 text-muted">Designing resilient
+                                waterfronts in South Asia — climate‑forward
+                                urbanism.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card award-card h-100 p-3">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <i
+                                    class="fa-solid fa-medal fa-2x text-primary"></i>
+                                <h5 class="mb-0">Regional Design Award</h5>
+                            </div>
+                            <p class="mb-2 text-muted">Cultural Arts Center
+                                cited for community engagement and flexible
+                                programming.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients -->
+        <section class="py-5" id="clients">
+            <div class="container">
+                <h2 class="section-title">Selected Clients</h2>
+                <p class="section-subtitle">Public agencies, private developers,
+                    universities, and mission‑driven organizations.</p>
+                <div
+                    class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-4 align-items-center text-center">
+                    <div class="col"><img
+                            src="./asset/images/clients/client1.png"
+                            class="client-logo img-fluid"
+                            alt="Client 1" /></div>
+                    <div class="col"><img
+                            src="./asset/images/clients/client2.png"
+                            class="client-logo img-fluid"
+                            alt="Client 2" /></div>
+                    <div class="col"><img
+                            src="./asset/images/clients/client3.png"
+                            class="client-logo img-fluid"
+                            alt="Client 3" /></div>
+                    <div class="col"><img
+                            src="./asset/images/clients/client4.png"
+                            class="client-logo img-fluid"
+                            alt="Client 4" /></div>
+                    <div class="col"><img
+                            src="./asset/images/clients/client5.png"
+                            class="client-logo img-fluid"
+                            alt="Client 5" /></div>
+                    <div class="col"><img
+                            src="./asset/images/clients/client6.png"
+                            class="client-logo img-fluid"
+                            alt="Client 6" /></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div
+                    class="p-4 p-md-5 rounded-4 d-lg-flex align-items-center justify-content-between"
+                    style="background:linear-gradient(135deg, var(--primary-color), var(--primary-hover-color)); color:#fff;">
+                    <div>
+                        <h3 class="mb-2">Let’s build something remarkable
+                            together</h3>
+                        <p class="mb-0 opacity-90">Talk to our team about your
+                            next project.</p>
+                    </div>
+                    <a href="./contact.html"
+                        class="btn btn-light mt-3 mt-lg-0">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

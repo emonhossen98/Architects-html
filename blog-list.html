@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — Blogs</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="./asset/css/style.css" />
+    <link rel="stylesheet" href="./asset/css/responsive.css" />
+    <style>
+       :root { --page-hero-h: 46vh; }
+    .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+    </style>
+  </head>
+  <body>
+   <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To Call</a></li>
+                <li><a class="dropdown-item" href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item" href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2" href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="page-hero">
+        <div class="container position-relative">
+            <h1 class="display-5 fw-bold">Blogs & Insights</h1>
+            <p class="lead mb-2">Stories on architecture, interiors, urbanism & sustainability.</span></p>
+            <div class="breadcrumbs small opacity-75">
+                <a href="./index.html">Home</a> · <span>Blogs</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog + Sidebar -->
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Posts -->
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <!-- Card 1 -->
+              <div class="col-md-6">
+                <article class="card blog-card h-100 border-0 shadow-sm">
+                  <a href="blog-details.html" class="ratio ratio-16x9 overflow-hidden">
+                    <img src="./asset/images/news/news_1.jpg" class="card-img-top object-fit-cover" alt="Green Office Complex" />
+                  </a>
+                  <div class="card-body">
+                    <a href="#" class="badge rounded-pill text-bg-light me-2">Sustainability</a>
+                    <a href="#" class="badge rounded-pill text-bg-light">Workplace</a>
+                    <h5 class="mt-2"><a href="blog-details.html" class="text-decoration-none text-dark">Green Office Complex wins 2025 sustainability prize</a></h5>
+                    <p class="text-muted mb-3">Recognized for net‑zero strategy and adaptive façade systems.</p>
+                    <div class="d-flex align-items-center small text-secondary">
+                      <i class="fa-regular fa-calendar me-2"></i>
+                      <span>Aug 12, 2025</span>
+                      <span class="mx-2">•</span>
+                      <i class="fa-regular fa-clock me-2"></i>
+                      <span>4 min read</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <!-- Card 2 -->
+              <div class="col-md-6">
+                <article class="card blog-card h-100 border-0 shadow-sm">
+                  <a href="blog-details.html" class="ratio ratio-16x9 overflow-hidden">
+                    <img src="./asset/images/news/news_2.jpg" class="card-img-top object-fit-cover" alt="Resilient waterfronts" />
+                  </a>
+                  <div class="card-body">
+                    <a href="#" class="badge rounded-pill text-bg-light me-2">Urbanism</a>
+                    <a href="#" class="badge rounded-pill text-bg-light">Research</a>
+                    <h5 class="mt-2"><a href="blog-details.html" class="text-decoration-none text-dark">Designing resilient waterfronts in South Asia</a></h5>
+                    <p class="text-muted mb-3">A climate‑forward approach to coastal public realms.</p>
+                    <div class="d-flex align-items-center small text-secondary">
+                      <i class="fa-regular fa-calendar me-2"></i>
+                      <span>Jul 28, 2025</span>
+                      <span class="mx-2">•</span>
+                      <i class="fa-regular fa-clock me-2"></i>
+                      <span>6 min read</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <!-- Card 3 -->
+              <div class="col-md-6">
+                <article class="card blog-card h-100 border-0 shadow-sm">
+                  <a href="blog-details.html" class="ratio ratio-16x9 overflow-hidden">
+                    <img src="./asset/images/news/news_3.jpg" class="card-img-top object-fit-cover" alt="New Dhaka studio" />
+                  </a>
+                  <div class="card-body">
+                    <a href="#" class="badge rounded-pill text-bg-light me-2">Studio</a>
+                    <a href="#" class="badge rounded-pill text-bg-light">Culture</a>
+                    <h5 class="mt-2"><a href="blog-details.html" class="text-decoration-none text-dark">New Dhaka studio expansion</a></h5>
+                    <p class="text-muted mb-3">Doubling capacity to support civic and cultural projects.</p>
+                    <div class="d-flex align-items-center small text-secondary">
+                      <i class="fa-regular fa-calendar me-2"></i>
+                      <span>Jun 14, 2025</span>
+                      <span class="mx-2">•</span>
+                      <i class="fa-regular fa-clock me-2"></i>
+                      <span>3 min read</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <!-- Card 4 (example) -->
+              <div class="col-md-6">
+                <article class="card blog-card h-100 border-0 shadow-sm">
+                  <a href="blog-details.html" class="ratio ratio-16x9 overflow-hidden">
+                    <img src="./asset/images/f-1.jpg" class="card-img-top object-fit-cover" alt="Parametric daylight" />
+                  </a>
+                  <div class="card-body">
+                    <a href="#" class="badge rounded-pill text-bg-light me-2">Design</a>
+                    <a href="#" class="badge rounded-pill text-bg-light">How‑to</a>
+                    <h5 class="mt-2"><a href="blog-details.html" class="text-decoration-none text-dark">Parametric daylight studies for high‑rise façades</a></h5>
+                    <p class="text-muted mb-3">Using adaptive fins to balance glare and view.</p>
+                    <div class="d-flex align-items-center small text-secondary">
+                      <i class="fa-regular fa-calendar me-2"></i>
+                      <span>May 02, 2025</span>
+                      <span class="mx-2">•</span>
+                      <i class="fa-regular fa-clock me-2"></i>
+                      <span>7 min read</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Blog pagination" class="mt-4">
+              <ul class="pagination pagination-rounded">
+                <li class="page-item disabled"><span class="page-link">Prev</span></li>
+                <li class="page-item active"><span class="page-link">1</span></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <!-- Sidebar -->
+          <aside class="col-lg-4">
+            <!-- Search -->
+            <div class="card border-0 shadow-sm p-3 mb-4">
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search articles…" aria-label="Search" />
+                <button class="btn btn-primary" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+              </form>
+            </div>
+
+            <!-- Categories -->
+            <div class="card border-0 shadow-sm p-3 mb-4">
+              <h5 class="mb-3 text-primary">Categories</h5>
+              <ul class="list-unstyled mb-0">
+                <li class="d-flex justify-content-between align-items-center py-1 border-bottom">
+                  <a href="#" class="text-decoration-none text-dark">Sustainability</a><span class="badge bg-light text-dark">8</span>
+                </li>
+                <li class="d-flex justify-content-between align-items-center py-1 border-bottom">
+                  <a href="#" class="text-decoration-none text-dark">Interior Design</a><span class="badge bg-light text-dark">12</span>
+                </li>
+                <li class="d-flex justify-content-between align-items-center py-1 border-bottom">
+                  <a href="#" class="text-decoration-none text-dark">Urbanism</a><span class="badge bg-light text-dark">5</span>
+                </li>
+                <li class="d-flex justify-content-between align-items-center py-1">
+                  <a href="#" class="text-decoration-none text-dark">Studio</a><span class="badge bg-light text-dark">9</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Recent Posts -->
+            <div class="card border-0 shadow-sm p-3 mb-4">
+              <h5 class="mb-3 text-primary">Recent Posts</h5>
+              <div class="d-flex mb-3 small align-items-center">
+                <img src="./asset/images/news/news_3.jpg" class="rounded me-3" width="72" height="60" style="object-fit:cover" alt="thumb" />
+                <div>
+                  <a href="blog-details.html" class="text-decoration-none text-dark">New Dhaka studio expansion</a>
+                  <div class="text-secondary">Jun 14, 2025</div>
+                </div>
+              </div>
+              <div class="d-flex mb-3 small align-items-center">
+                <img src="./asset/images/news/news_2.jpg" class="rounded me-3" width="72" height="60" style="object-fit:cover" alt="thumb" />
+                <div>
+                  <a href="blog-details.html" class="text-decoration-none text-dark">Resilient waterfronts in South Asia</a>
+                  <div class="text-secondary">Jul 28, 2025</div>
+                </div>
+              </div>
+              <div class="d-flex small align-items-center">
+                <img src="./asset/images/f-1.jpg" class="rounded me-3" width="72" height="60" style="object-fit:cover" alt="thumb" />
+                <div>
+                  <a href="blog-details.html" class="text-decoration-none text-dark">Parametric daylight studies</a>
+                  <div class="text-secondary">May 02, 2025</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tags -->
+            <div class="card border-0 shadow-sm p-3">
+              <h5 class="mb-3 text-primary">Tags</h5>
+              <div class="gap-2 d-flex flex-wrap">
+                <a class="btn btn-sm btn-outline-secondary" href="#">LEED</a>
+                <a class="btn btn-sm btn-outline-secondary" href="#">Net‑Zero</a>
+                <a class="btn btn-sm btn-outline-secondary" href="#">Parametric</a>
+                <a class="btn btn-sm btn-outline-secondary" href="#">Workplace</a>
+                <a class="btn btn-sm btn-outline-secondary" href="#">Housing</a>
+                <a class="btn btn-sm btn-outline-secondary" href="#">Resilience</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

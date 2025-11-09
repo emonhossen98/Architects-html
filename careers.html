@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — Careers</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet" />
+    <style>
+      :root { --page-hero-h: 46vh; --primary-color:#ff7f7e; --primary-hover-color:#ff6564; --secondary-color:#3498db; --dark-bg:#1a1a1a; --light-gray:#f8f9fa; }
+      body { font-family:"Nunito Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:#2b2b2b; background:#fff; }
+      /* Header */
+      #header .navbar { background:rgba(255,255,255,.95); backdrop-filter: blur(10px); box-shadow:0 2px 10px rgba(0,0,0,.08); }
+      #header .navbar-brand { font-weight:800; color:var(--primary-color)!important; letter-spacing:.3px; }
+      .nav-link.active, .nav-link:hover { color:var(--secondary-color)!important; }
+      /* Hero */
+       .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+      /* Toolbar */
+      .toolbar { background:var(--light-gray); border-top:1px solid #eee; border-bottom:1px solid #eee; }
+      .filter-badge { border:1px dashed #ddd; border-radius:20px; padding:6px 12px; font-size:.85rem; background:#fff; }
+      .btn-ghost { border:1px solid #ddd; background:#fff; border-radius:6px; }
+      /* Cards */
+      .role-card { border:none; border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 10px 30px rgba(0,0,0,.08); transition: transform .25s, box-shadow .25s; height:100%; }
+      .role-card:hover { transform: translateY(-4px); box-shadow:0 18px 48px rgba(0,0,0,.12); }
+      .role-thumb { height: 180px; }
+      .role-thumb img { width:100%; height:100%; object-fit:cover; }
+      .pill { display:inline-block; padding:4px 10px; font-size:.75rem; background:rgba(52,152,219,.1); color:var(--secondary-color); border-radius:999px; margin-right:6px; }
+      .values-card { border:none; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+      .perk { border:1px solid #eee; border-radius:12px; padding:16px; height:100%; }
+      /* CTA */
+      .cta-band { background: linear-gradient( to right, var(--secondary-color), var(--primary-color) ); color:#fff; border-radius: 12px; }
+      /* Footer */
+      #footer { background:var(--dark-bg); color:#fff; padding:60px 0 30px; }
+      #footer .footer-section h5{ color:#fff; margin-bottom:20px; font-weight:700; }
+      #footer .footer-section ul{ list-style:none; padding:0; }
+      #footer .footer-section ul li{ margin-bottom:8px; }
+      #footer .footer-section ul li a{ color:#bbb; text-decoration:none; }
+      #footer .footer-section ul li a:hover{ color:var(--secondary-color); }
+      #footer .footer-bottom{ border-top:1px solid #333; margin-top:40px; padding-top:20px; text-align:center; color:#bbb; }
+    </style>
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/responsive.css">
+  </head>
+  <body>
+    <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To
+                    Call</a></li>
+                <li><a class="dropdown-item"
+                    href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item"
+                    href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2"
+                href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container position-relative">
+        <h1 class="display-5 fw-bold">Careers at Beryl</h1>
+        <p class="lead mb-2">Design the future with us — sustainable,
+          human-centered,
+          brilliant.</p>
+        <div class="breadcrumbs small opacity-75">
+          <a href="./index.html">Home</a> · <span>Careers</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <img class="w-100 rounded-3 shadow"
+              src="https://images.unsplash.com/photo-1542621334-a254cf47733d?auto=format&fit=crop&w=1200&q=60"
+              alt="Studio culture" />
+          </div>
+          <div class="col-lg-6">
+            <h2 class="fw-bold" style="color:var(--primary-color)">Join our
+              studio</h2>
+            <p>We’re a multidisciplinary team shaping resilient cities and
+              timeless spaces. If you love solving complex design problems with
+              sustainability at the core, you’ll feel right at home.</p>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><i
+                  class="fa-solid fa-check text-success me-2"></i>Open,
+                collaborative culture</li>
+              <li class="mb-2"><i
+                  class="fa-solid fa-check text-success me-2"></i>Meaningful
+                impact through design</li>
+              <li class="mb-2"><i
+                  class="fa-solid fa-check text-success me-2"></i>Growth,
+                mentorship & research support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toolbar / Filters -->
+    <section class="toolbar py-3">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-4">
+            <select id="deptFilter" class="form-select">
+              <option value>All Departments</option>
+              <option value="architecture">Architecture</option>
+              <option value="interior">Interior Design</option>
+              <option value="engineering">Engineering</option>
+              <option value="pm">Project Management</option>
+              <option value="visual">3D/Visualization</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <select id="locFilter" class="form-select">
+              <option value>All Locations</option>
+              <option value="dhaka">Dhaka</option>
+              <option value="chattogram">Chattogram</option>
+              <option value="remote">Remote</option>
+            </select>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <div id="activeFilters"
+              class="d-flex flex-wrap justify-content-md-end"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Roles -->
+    <main class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="m-0"
+            style="color: var(--primary-color); font-weight:800">Open Roles</h2>
+          <a href="#apply" class="btn btn-dark" data-bs-toggle="modal"
+            data-bs-target="#applyModal"><i
+              class="fa-solid fa-paper-plane me-1"></i>Send Resume</a>
+        </div>
+        <div class="row g-4" id="roleGrid"></div>
+      </div>
+    </main>
+
+    <!-- Our Values -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-4">
+            <div class="card values-card h-100">
+              <div class="card-body">
+                <h3 class="fw-bold" style="color:var(--primary-color)">Our
+                  Values</h3>
+                <p>We design for people, planet, and performance. Our values
+                  shape the culture we’re proud of.</p>
+                <ul class="list-unstyled small m-0">
+                  <li class="mb-2"><i
+                      class="fa-solid fa-leaf me-2 text-success"></i>Sustainability
+                    first</li>
+                  <li class="mb-2"><i
+                      class="fa-solid fa-users me-2 text-primary"></i>Collaboration
+                    & empathy</li>
+                  <li class="mb-2"><i
+                      class="fa-solid fa-flask me-2 text-warning"></i>Research-driven
+                    practice</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-graduation-cap"></i> <strong
+                    class="d-block">Mentorship</strong><small>1:1 growth
+                    plans</small></div></div>
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-medal"></i> <strong
+                    class="d-block">Recognition</strong><small>Annual
+                    awards</small></div></div>
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-house-chimney"></i> <strong
+                    class="d-block">Hybrid</strong><small>Flexible
+                    hours</small></div></div>
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-stethoscope"></i> <strong
+                    class="d-block">Health</strong><small>Medical
+                    coverage</small></div></div>
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-earth-asia"></i> <strong
+                    class="d-block">Impact</strong><small>CSR
+                    programs</small></div></div>
+              <div class="col-md-4"><div class="perk h-100"><i
+                    class="fa-solid fa-plane"></i> <strong
+                    class="d-block">Travel</strong><small>Site
+                    visits</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="py-5">
+      <div class="container">
+        <div
+          class="p-4 p-md-5 cta-band d-flex flex-column flex-md-row align-items-center justify-content-between">
+          <div class="mb-3 mb-md-0">
+            <h3 class="fw-bold m-0">Can’t find the right role?</h3>
+            <p class="m-0">Send your portfolio to
+              <strong>careers@beryl-architects.com</strong>. We review every
+              application.</p>
+          </div>
+          <button class="btn btn-light btn-lg" data-bs-toggle="modal"
+            data-bs-target="#applyModal">Apply Now</button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <div class="footer-section">
+              <h5>beryl-architects</h5>
+              <p>Award-winning architectural solutions that blend
+                innovation, sustainability, and timeless
+                design.</p>
+              <p><strong>Address:</strong><br />Dhanmondi Road,
+                Mirpur<br />Dhaka 1207,
+                Bangladesh<br />info@beryl-architects.com</p>
+            </div>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-section">
+              <h5>Services</h5>
+              <ul>
+                <li><a
+                    href="./service-details.html?service=interior">Architecture</a></li>
+                <li><a href="./service-details.html?service=interior">Interior
+                    Design</a></li>
+                <li><a href="./service-details.html?service=interior">Urban
+                    Planning</a></li>
+                <li><a href="./service-details.html?service=interior">Project
+                    Management</a></li>
+                <li><a
+                    href="./service-details.html?service=interior">Sustainability
+                    Consulting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-section">
+              <h5>Company</h5>
+              <ul>
+                <li><a href="./about.html">About</a></li>
+                <li><a
+                    href="./services.html">Services</a></li>
+                <li><a href="./team.html">Team</a></li>
+                <li><a href="./blog-list.html">Blog</a></li>
+                <li><a
+                    href="./careers.html">Careers</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-section">
+              <h5>Connect</h5>
+              <div class="mb-3">
+                <a href="#" class="text-light me-3"
+                  aria-label="Facebook"><i
+                    class="fab fa-facebook fa-lg"></i></a>
+                <a href="#" class="text-light me-3"
+                  aria-label="Twitter"><i
+                    class="fab fa-x-twitter fa-lg"></i></a>
+                <a href="#" class="text-light me-3"
+                  aria-label="Instagram"><i
+                    class="fab fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-light"
+                  aria-label="LinkedIn"><i
+                    class="fab fa-linkedin fa-lg"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+            rights reserved.</p></div>
+      </div>
+    </footer>
+
+    <!-- Apply Modal -->
+    <div class="modal fade" id="applyModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Apply to Beryl Architects</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form id="applyForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Applying For</label>
+                  <select class="form-select" id="applyRole"></select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Portfolio URL</label>
+                  <input type="url" class="form-control"
+                    placeholder="https://" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Cover Letter</label>
+                  <textarea class="form-control" rows="4"
+                    placeholder="Tell us why you’re a great fit…"></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Resume (PDF)</label>
+                  <input type="file" class="form-control"
+                    accept="application/pdf" />
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost"
+              data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-dark"
+              id="submitApplication">Submit Application</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Roles dataset (replace with CMS/API)
+      const roles = [
+        { id:1, title:'Senior Architect', dept:'architecture', loc:'dhaka', type:'Full-time', img:'https://images.unsplash.com/photo-1542621334-a254cf47733d?auto=format&fit=crop&w=1200&q=60', tags:['Revit','Codes','Team Lead'] },
+        { id:2, title:'Interior Designer', dept:'interior', loc:'dhaka', type:'Full-time', img:'https://images.unsplash.com/photo-1542621334-a254cf47733d?auto=format&fit=crop&w=1200&q=60', tags:['FF&E','Workplace','Retail'] },
+        { id:3, title:'Structural Engineer', dept:'engineering', loc:'chattogram', type:'Full-time', img:'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60', tags:['ETABS','SAFE','Steel/RC'] },
+        { id:4, title:'Project Manager', dept:'pm', loc:'dhaka', type:'Contract', img:'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60', tags:['Scheduling','Budget','Stakeholders'] },
+        { id:5, title:'3D Visualizer', dept:'visual', loc:'remote', type:'Remote', img:'https://images.unsplash.com/photo-1579165466741-7f35e4755660?auto=format&fit=crop&w=1200&q=60', tags:['Blender','V-Ray','Unreal'] },
+      ];
+
+      const grid = document.getElementById('roleGrid');
+      const deptFilter = document.getElementById('deptFilter');
+      const locFilter = document.getElementById('locFilter');
+      const activeFilters = document.getElementById('activeFilters');
+      const applyRole = document.getElementById('applyRole');
+
+      function matchFilters(r){
+        const byDept = !deptFilter.value || r.dept === deptFilter.value;
+        const byLoc  = !locFilter.value || r.loc  === locFilter.value;
+        return byDept && byLoc;
+      }
+      function renderActiveFilters(){
+        activeFilters.innerHTML = '';
+        if(deptFilter.value){
+          const map = {architecture:'Architecture', interior:'Interior', engineering:'Engineering', pm:'Project Mgmt', visual:'3D/Visualization'};
+          activeFilters.insertAdjacentHTML('beforeend', `<span class='filter-badge'><i class="fa-regular fa-bookmark me-1"></i>${map[deptFilter.value]}</span>`);
+        }
+        if(locFilter.value){
+          const map = {dhaka:'Dhaka', chattogram:'Chattogram', remote:'Remote'};
+          activeFilters.insertAdjacentHTML('beforeend', `<span class='filter-badge'><i class="fa-solid fa-location-dot me-1"></i>${map[locFilter.value]}</span>`);
+        }
+      }
+      function renderGrid(){
+        const filtered = roles.filter(matchFilters);
+        grid.innerHTML = filtered.map(r => `
+          <div class="col-12 col-md-6 col-lg-4">
+            <a href="./singlecareers.html">
+            <article class="card role-card h-100">
+              <div class="role-thumb"><img loading="lazy" src="${r.img}" alt="${r.title}" /></div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="pill">${r.type}</span>
+                  <small class="text-muted"><i class="fa-solid fa-location-dot me-1"></i>${r.loc.charAt(0).toUpperCase()+r.loc.slice(1)}</small>
+                </div>
+                <h5 class="card-title" style="color:var(--primary-color);font-weight:800">${r.title}</h5>
+                <div class="mb-2">${r.tags.map(t=>`<span class='pill'>${t}</span>`).join('')}</div>
+                <button class="btn btn-dark btn-sm" onclick='openApply(${r.id})'><i class="fa-solid fa-paper-plane me-1"></i>Apply</button>
+              </div>
+            </article>
+            </a>
+          </div>`).join('');
+        renderActiveFilters();
+        // Fill modal select
+        applyRole.innerHTML = roles.map(r=>`<option value='${r.title}'>${r.title}</option>`).join('');
+      }
+      function openApply(id){
+        const role = roles.find(r=>r.id===id);
+        if(role){
+          applyRole.value = role.title;
+          const modal = new bootstrap.Modal(document.getElementById('applyModal'));
+          modal.show();
+        }
+      }
+      [deptFilter, locFilter].forEach(el=>el.addEventListener('input', renderGrid));
+      renderGrid();
+
+      // Fake submit handler
+      document.getElementById('submitApplication').addEventListener('click', ()=>{
+        const btn = document.getElementById('submitApplication');
+        btn.disabled = true; btn.textContent = 'Submitting...';
+        setTimeout(()=>{
+          btn.disabled = false; btn.textContent = 'Submit Application';
+          const toast=document.createElement('div');
+          toast.className='position-fixed bottom-0 end-0 p-3';
+          toast.innerHTML=`<div class='alert alert-success shadow' role='alert'><i class='fa-solid fa-circle-check me-1'></i> Application sent! We'll be in touch.</div>`;
+          document.body.appendChild(toast); setTimeout(()=>toast.remove(),1500);
+          bootstrap.Modal.getInstance(document.getElementById('applyModal')).hide();
+        }, 1200);
+      });
+    </script>
+  </body>
+</html>

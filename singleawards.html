@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — Award Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/responsive.css">
+    <style>
+      :root { --page-hero-h: 46vh; --primary-color:#ff7f7e; --primary-hover-color:#ff6564; --secondary-color:#3498db; --dark-bg:#1a1a1a; --light-gray:#f8f9fa; }
+      body { font-family: "Roboto", system-ui, -apple-system, Segoe UI, sans-serif; line-height:1.7; color:#333; background:#fff; }
+      /* Header */
+      #header .navbar { background:rgba(255,255,255,.95); backdrop-filter:blur(10px); box-shadow:0 2px 10px rgba(0,0,0,.1); }
+      #header .navbar-brand { font-weight:bold; color:var(--primary-color)!important; }
+      .nav-link.active,.nav-link:hover { color:var(--secondary-color)!important; }
+      .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+      /* Details */
+      .meta { color:#666; font-size:.95rem; }
+      .meta .dot{ width:6px; height:6px; background:#bbb; border-radius:999px; display:inline-block; margin:0 10px; }
+      .cover { border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.12); }
+      .cover img { width:100%; height:auto; display:block; }
+      .highlight-box { background:var(--light-gray); border-left:5px solid var(--primary-color); padding:1.2rem; border-radius:8px; }
+      .tag { display:inline-block; padding:6px 12px; margin:4px 6px 0 0; font-size:.8rem; background:rgba(52,152,219,.12); color:var(--secondary-color); border-radius:999px; font-weight:600; }
+      .btn-ghost { border:1px solid #ddd; background:#fff; border-radius:8px; }
+      .gallery img { width:100%; height:100%; object-fit:cover; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,.08); }
+      .side-card { border:none; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+      .side-card .list-group-item{ border:0; border-bottom:1px dashed #eee; }
+      .pn a{ text-decoration:none; display:flex; align-items:center; gap:10px; padding:14px 16px; border:1px solid #eee; border-radius:10px; }
+      .pn a:hover{ background:#fafafa; border-color:#ddd; }
+      /* Footer */
+      #footer { background:var(--dark-bg); color:#fff; padding:60px 0 30px; }
+      #footer .footer-section h5{ color:#fff; margin-bottom:20px; font-weight:600; }
+      #footer .footer-section ul{ list-style:none; padding:0; }
+      #footer .footer-section ul li{ margin-bottom:8px; }
+      #footer .footer-section ul li a{ color:#bbb; text-decoration:none; transition:color .3s ease; }
+      #footer .footer-section ul li a:hover{ color:var(--secondary-color); }
+      #footer .footer-bottom{ border-top:1px solid #444; margin-top:40px; padding-top:20px; text-align:center; color:#bbb; }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To Call</a></li>
+                <li><a class="dropdown-item" href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item" href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2" href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+
+    <section class="page-hero">
+      <div class="container position-relative">
+        <h1 class="display-5 fw-bold">Award Details</h1>
+        <p class="lead mb-2">Celebrating milestones and honors that define our
+          journey</p>
+        <div class="breadcrumbs small opacity-75">
+          <a href="./index.html">Home</a> · <a href="./awards.html">Awards</a> · <span>Details</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Content -->
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <figure class="cover mb-4">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1600&q=60" alt="Award trophy" />
+            </figure>
+
+            <h2 class="fw-bold" style="color:var(--primary-color)">International Design Excellence Award</h2>
+            <div class="meta mb-3">
+              <span><i class="fa-regular fa-calendar me-1"></i>2025</span>
+              <span class="dot"></span>
+              <span><i class="fa-solid fa-location-dot me-1"></i>Chicago, USA</span>
+              <span class="dot"></span>
+              <span><i class="fa-regular fa-bookmark me-1"></i>Design Excellence</span>
+            </div>
+
+            <p class="lead">Honored for our innovative use of sustainable materials in high-rise architecture and a human-centered approach to dense urban living.</p>
+
+            <div class="highlight-box my-4">
+              <h5 class="fw-bold mb-2"><i class="fa-solid fa-trophy me-2"></i>Why We Won</h5>
+              <p>The jury highlighted seamless integration of passive cooling, daylight optimization, and modular façade systems, achieving significant energy savings while elevating resident comfort.</p>
+            </div>
+
+            <div class="row g-3 gallery mb-4">
+              <div class="col-6 col-md-4"><img loading="lazy" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=60" alt="Project view 1"></div>
+              <div class="col-6 col-md-4"><img loading="lazy" src="https://images.unsplash.com/photo-1495197359483-d092478c170a?auto=format&fit=crop&w=900&q=60" alt="Project view 2"></div>
+              <div class="col-6 col-md-4"><img loading="lazy" src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=60" alt="Project view 3"></div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="tag">Sustainability</span>
+              <span class="tag">High-Rise</span>
+              <span class="tag">Façade</span>
+              <span class="tag">Passive Cooling</span>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#" class="btn btn-dark"><i class="fa-solid fa-newspaper me-1"></i> Press Release</a>
+              <a href="#" class="btn btn-ghost"><i class="fa-solid fa-box-archive me-1"></i> Download Media Kit</a>
+              <button class="btn btn-ghost" onclick="copyCitation()"><i class="fa-regular fa-copy me-1"></i> Copy Citation</button>
+            </div>
+
+            <!-- Prev / Next -->
+            <div class="row mt-5 pn g-3">
+              <div class="col-md-6">
+                <a href="#" class="w-100"><i class="fa-solid fa-arrow-left"></i> <span class="text-truncate">Excellence in Interior Design (2022)</span></a>
+              </div>
+              <div class="col-md-6 text-md-end">
+                <a href="#" class="w-100 justify-content-end"><span class="text-truncate">Sustainable Architecture Award (2024)</span> <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="col-lg-4">
+            <div class="card side-card mb-4">
+              <div class="card-body">
+                <h5 class="fw-bold">Award Info</h5>
+                <ul class="list-unstyled small m-0">
+                  <li class="mb-2"><strong>Organizer:</strong> Industrial Designers Society</li>
+                  <li class="mb-2"><strong>Category:</strong> Design Excellence — Architecture</li>
+                  <li class="mb-2"><strong>Project:</strong> Skyline Residential Tower</li>
+                  <li class="mb-2"><strong>Client:</strong> Skyline Developments</li>
+                </ul>
+                <hr>
+                <div class="share d-flex gap-2">
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on Facebook"><i class="fab fa-facebook"></i></a>
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on X"><i class="fab fa-x-twitter"></i></a>
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card side-card">
+              <div class="card-body">
+                <h5 class="fw-bold mb-3">Other Recognitions</h5>
+                <div class="list-group list-group-flush">
+                  <a href="#" class="list-group-item list-group-item-action">Sustainable Architecture Award — 2024</a>
+                  <a href="#" class="list-group-item list-group-item-action">Asian Architect of the Year — 2023</a>
+                  <a href="#" class="list-group-item list-group-item-action">Community Impact Award — 2020</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function copyCitation(){
+        const text = 'Beryl Architects (2025). International Design Excellence Award — Skyline Residential Tower, Chicago.';
+        navigator.clipboard.writeText(text).then(()=>{
+          const toast=document.createElement('div');
+          toast.className='position-fixed bottom-0 end-0 p-3';
+          toast.innerHTML=`<div class='alert alert-success shadow' role='alert'><i class='fa-solid fa-clipboard-check me-1'></i> Copied!'</div>`;
+          document.body.appendChild(toast);
+          setTimeout(()=>toast.remove(),1500);
+        });
+      }
+    </script>
+  </body>
+</html>

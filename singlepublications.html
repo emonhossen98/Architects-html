@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beryl Architects — Publication Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@100..900&family=Nunito+Sans:wght@300;400;600;700;800&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      :root { --page-hero-h: 46vh; --primary-color:#ff7f7e; --primary-hover-color:#ff6564; --secondary-color:#3498db; --dark-bg:#1a1a1a; --light-gray:#f8f9fa; }
+      body { font-family:"Roboto", system-ui, -apple-system, Segoe UI, sans-serif; line-height:1.7; color:#303030; background:#fff; }
+
+      /* Header */
+      #header .navbar { background:rgba(255,255,255,.95); backdrop-filter:blur(10px); box-shadow:0 2px 10px rgba(0,0,0,.08); }
+      #header .navbar-brand { font-weight:800; color:var(--primary-color)!important; letter-spacing:.2px; }
+      .nav-link.active,.nav-link:hover { color:var(--secondary-color)!important; }
+
+      /* Hero */
+         .page-hero { height: var(--page-hero-h); background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('./asset/images/about/about.jpg') center/cover no-repeat; display:grid; place-items:center; color:#fff; text-align:center; }
+    .breadcrumbs a { color:#fff; opacity:.9; text-decoration:none; }
+    .breadcrumbs a:hover{ text-decoration:underline; }
+
+      /* Content */
+      .pub-cover { border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.12); }
+      .pub-meta { color:#666; font-size:.95rem; }
+      .pub-meta .dot { width:6px; height:6px; background:#bbb; border-radius:999px; display:inline-block; margin:0 10px; }
+      .tag { display:inline-block; padding:6px 12px; margin:4px 6px 0 0; font-size:.8rem; background:rgba(52,152,219,.1); color:var(--secondary-color); border-radius:999px; }
+      .highlight-box { background:var(--light-gray); border-left:4px solid var(--primary-color); padding:1.2rem; border-radius:8px; }
+      .btn-ghost { border:1px solid #ddd; background:#fff; border-radius:8px; }
+
+      /* Side card */
+      .side-card { border:none; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+      .side-card .list-group-item { border:0; border-bottom:1px dashed #eee; }
+      .share a { text-decoration:none; }
+
+      /* Prev/Next */
+      .pn a { text-decoration:none; display:flex; align-items:center; gap:10px; padding:14px 16px; border:1px solid #eee; border-radius:10px; }
+      .pn a:hover { border-color:#ddd; background:#fafafa; }
+
+      /* Footer */
+      #footer { background:var(--dark-bg); color:#fff; padding:60px 0 30px; }
+      #footer .footer-section h5{ color:#fff; margin-bottom:20px; font-weight:600; }
+      #footer .footer-section ul{ list-style:none; padding:0; }
+      #footer .footer-section ul li{ margin-bottom:8px; }
+      #footer .footer-section ul li a{ color:#bbb; text-decoration:none; transition:color .3s ease; }
+      #footer .footer-section ul li a:hover{ color:var(--secondary-color); }
+      #footer .footer-bottom{ border-top:1px solid #444; margin-top:40px; padding-top:20px; text-align:center; color:#bbb; }
+
+      @media (max-width: 991px){ .pn .text-truncate{ max-width: 70vw; } }
+    </style>
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/responsive.css">
+  </head>
+  <body>
+      <!-- Navigation -->
+    <nav id="header" class="navbar navbar-expand-lg navbar-light fixed-top"
+      style="background: rgba(255, 255, 255, 0.95); color: rgba(255, 255, 255, 0.95);">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">Beryl Architects</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link"
+                href="./index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./services.html">Services</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"
+                href="#"
+                id="navServices"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false">
+                Explore
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="navServices">
+                <li><a class="dropdown-item"
+                    href="./awards.html">Awards</a></li>
+                <li><a class="dropdown-item" href="./booktocall.html">Book To Call</a></li>
+                <li><a class="dropdown-item" href="./careers.html">Careers</a></li>
+                <li><a class="dropdown-item" href="./faq.html">Faq</a></li>
+                <li><a class="dropdown-item" href="./publications.html">Publications</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="./contact.html">Contact</a></li>
+
+            <!-- Button-like menu link -->
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary px-4 py-2" href="./booktocall.html">Books to
+                Call</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+        <section class="page-hero">
+            <div class="container position-relative">
+                <h1 class="display-5 fw-bold">Publication Details</h1>
+                <p class="lead mb-2">Research, press features, and thought leadership by
+          Beryl Architects</p>
+                <div class="breadcrumbs small opacity-75">
+                    <a href="./index.html">Home</a> ·  <a href="./publications.html">Publications</a> · <span>Details</span>
+                </div>
+            </div>
+        </section>
+
+    <!-- Content -->
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <figure class="pub-cover mb-4">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=60" alt="Publication cover" class="w-100" />
+            </figure>
+
+            <h2 class="fw-bold mb-2" style="color:var(--primary-color)">Passive Cooling Strategies for Tropical High-Rises</h2>
+            <div class="pub-meta mb-3">
+              <span><i class="fa-regular fa-user me-1"></i>F. Sultana, A. Hassan</span>
+              <span class="dot"></span>
+              <span><i class="fa-regular fa-calendar me-1"></i>2025</span>
+              <span class="dot"></span>
+              <span><i class="fa-regular fa-file-lines me-1"></i>Journal</span>
+            </div>
+
+            <p>Published in the <strong>Journal of Sustainable Architecture</strong>, this paper explores innovative passive cooling design methods suitable for tropical high-rise buildings. The study combines computational simulation with real-world case studies to demonstrate energy savings and improved occupant comfort.</p>
+
+            <div class="highlight-box my-4">
+              <h5 class="fw-bold mb-2"><i class="fa-solid fa-quote-left me-2"></i>Abstract</h5>
+              <p>This research identifies design techniques that minimize mechanical cooling needs in dense urban conditions. Strategies include building orientation, façade shading, double-skin facades, and integration of vertical greenery systems.</p>
+            </div>
+
+            <p>Results show that with optimized design, energy consumption for cooling can be reduced by up to <strong>35%</strong>. The findings advocate for scalable adoption across tropical cities facing climate challenges.</p>
+
+            <div class="mt-3">
+              <span class="tag">Sustainability</span>
+              <span class="tag">High-Rise</span>
+              <span class="tag">Cooling</span>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="#" class="btn btn-dark"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Read Full Paper</a>
+              <button class="btn btn-ghost" onclick="copyCitation()"><i class="fa-solid fa-quote-left me-1"></i> Copy Citation</button>
+              <button class="btn btn-ghost" data-bs-toggle="modal" data-bs-target="#citeModal"><i class="fa-solid fa-book me-1"></i> BibTeX / APA</button>
+            </div>
+
+            <!-- Prev / Next navigation -->
+            <div class="row mt-5 pn g-3">
+              <div class="col-md-6">
+                <a href="#" class="w-100"><i class="fa-solid fa-arrow-left"></i> <span class="text-truncate">Daylight Optimization in Dense Urban Contexts</span></a>
+              </div>
+              <div class="col-md-6 text-md-end">
+                <a href="#" class="w-100 justify-content-end"><span class="text-truncate">Urban Infill & Community Cohesion: A Dhaka Case Study</span> <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="col-lg-4">
+            <div class="card side-card mb-4">
+              <div class="card-body">
+                <h5 class="fw-bold">Publication Info</h5>
+                <ul class="list-unstyled small m-0">
+                  <li class="mb-2"><strong>Journal:</strong> Journal of Sustainable Architecture</li>
+                  <li class="mb-2"><strong>Volume/Issue:</strong> 14(2), pp. 45–66</li>
+                  <li class="mb-2"><strong>DOI:</strong> 10.1234/jsa.2025.4566</li>
+                  <li class="mb-2"><strong>Keywords:</strong> passive cooling, simulation, façade, greenery</li>
+                </ul>
+                <hr>
+                <div class="share d-flex gap-2">
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on Facebook"><i class="fab fa-facebook"></i></a>
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on X"><i class="fab fa-x-twitter"></i></a>
+                  <a class="btn btn-ghost btn-sm" href="#" aria-label="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card side-card">
+              <div class="card-body">
+                <h5 class="fw-bold mb-3">Related Publications</h5>
+                <div class="list-group list-group-flush">
+                  <a href="#" class="list-group-item list-group-item-action">Urban Infill & Community Cohesion: A Dhaka Case Study (2024)</a>
+                  <a href="#" class="list-group-item list-group-item-action">Adaptive Reuse of Industrial Sheds for Cultural Hubs (2024)</a>
+                  <a href="#" class="list-group-item list-group-item-action">Daylight Optimization in Dense Urban Contexts (2023)</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- Citation Modal -->
+    <div class="modal fade" id="citeModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Cite this work</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="nav nav-tabs" id="citeTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="apa-tab" data-bs-toggle="tab" data-bs-target="#apa" type="button" role="tab">APA</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="bib-tab" data-bs-toggle="tab" data-bs-target="#bib" type="button" role="tab">BibTeX</button>
+              </li>
+            </ul>
+            <div class="tab-content pt-3">
+              <div class="tab-pane fade show active" id="apa" role="tabpanel">
+                <pre class="bg-light p-3 rounded"><code>Sultana, F., & Hassan, A. (2025). Passive Cooling Strategies for Tropical High-Rises. <i>Journal of Sustainable Architecture</i>, 14(2), 45–66. https://doi.org/10.1234/jsa.2025.4566</code></pre>
+              </div>
+              <div class="tab-pane fade" id="bib" role="tabpanel">
+                <pre class="bg-light p-3 rounded"><code>@article{Sultana2025PassiveCooling,
+  author  = {F. Sultana and A. Hassan},
+  title   = {Passive Cooling Strategies for Tropical High-Rises},
+  journal = {Journal of Sustainable Architecture},
+  year    = {2025},
+  volume  = {14},
+  number  = {2},
+  pages   = {45--66},
+  doi     = {10.1234/jsa.2025.4566}
+}</code></pre>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" onclick="copyBlock('#apa code')"><i class="fa-regular fa-copy me-1"></i>Copy APA</button>
+            <button type="button" class="btn btn-dark" onclick="copyBlock('#bib code')"><i class="fa-regular fa-copy me-1"></i>Copy BibTeX</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+   <footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>beryl-architects</h5>
+                            <p>Award-winning architectural solutions that blend
+                                innovation, sustainability, and timeless
+                                design.</p>
+                            <p><strong>Address:</strong><br />Dhanmondi Road,
+                                Mirpur<br />Dhaka 1207,
+                                Bangladesh<br />info@beryl-architects.com</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a
+                                        href="./service-details.html?service=interior">Architecture</a></li>
+                                <li><a href="./service-details.html?service=interior">Interior
+                                        Design</a></li>
+                                <li><a href="./service-details.html?service=interior">Urban
+                                        Planning</a></li>
+                                <li><a href="./service-details.html?service=interior">Project
+                                        Management</a></li>
+                                <li><a
+                                        href="./service-details.html?service=interior">Sustainability
+                                        Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Company</h5>
+                            <ul>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a
+                                        href="./services.html">Services</a></li>
+                                <li><a href="./team.html">Team</a></li>
+                                <li><a href="./blog-list.html">Blog</a></li>
+                                <li><a
+                                        href="./careers.html">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-section">
+                            <h5>Connect</h5>
+                            <div class="mb-3">
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Facebook"><i
+                                        class="fab fa-facebook fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Twitter"><i
+                                        class="fab fa-x-twitter fa-lg"></i></a>
+                                <a href="#" class="text-light me-3"
+                                    aria-label="Instagram"><i
+                                        class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-light"
+                                    aria-label="LinkedIn"><i
+                                        class="fab fa-linkedin fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom"><p>&copy; 2025 beryl-architects. All
+                        rights reserved.</p></div>
+            </div>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function copyCitation(){
+        const citation = "Sultana, F., & Hassan, A. (2025). Passive Cooling Strategies for Tropical High-Rises. Journal of Sustainable Architecture, 14(2), 45–66. https://doi.org/10.1234/jsa.2025.4566";
+        navigator.clipboard.writeText(citation).then(showToast);
+      }
+      function copyBlock(sel){
+        const text = document.querySelector(sel)?.innerText || '';
+        navigator.clipboard.writeText(text).then(showToast);
+      }
+      function showToast(){
+        const toast=document.createElement('div');
+        toast.className='position-fixed bottom-0 end-0 p-3';
+        toast.innerHTML=`<div class='alert alert-success shadow' role='alert'><i class='fa-solid fa-clipboard-check me-1'></i> Copied to clipboard!</div>`;
+        document.body.appendChild(toast);
+        setTimeout(()=>toast.remove(),1600);
+      }
+    </script>
+  </body>
+</html>
